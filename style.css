@@ -1,0 +1,235 @@
+body {
+    margin: 0;
+    background-color: #d9d5b2;
+    font-family: Arial, sans-serif;
+    position: relative;
+}
+
+.meniu-link {
+    background-color: #59e247;
+    border: 2px solid #2f7c25;
+    padding: 8px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    text-decoration: none; 
+    color:#091307;
+}
+
+.decor-circle {
+    position: absolute;   
+    border-radius: 50%;
+}
+.circle1 {
+    width: 90px;
+    height: 90px;
+    background-color: #a3c928;
+    top: 69px;
+    left: 35%;
+}
+
+.circle2 {
+    width: 45px;
+    height: 45px;
+    background-color: #3c9d2f;
+    top: 20px;
+    left: 60%;
+}
+
+.circle3 {
+    width: 110px;
+    height: 110px;
+    background-color: #a3c928;
+    top: 55px;
+    left: 70%;
+}
+
+.logo{
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    top: 50px;
+    left: 88%;
+}
+
+.meniu {
+    display: flex;
+    justify-content: flex-start;   
+    align-items: center;
+    gap: 15px;                     
+    padding: 20px 30px;  
+    flex-wrap: wrap;          
+}
+
+.meniu button {
+    background-color: #3c9d2f;
+    border: 2px solid #2f7c25;
+    padding: 8px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-size: 14px;
+}
+
+
+.icon {
+    width: 20px;
+    height: 20px;
+}
+
+
+.titlu {
+    position: absolute;   
+    left: 50%;
+    font-size: 24px;            
+    transform: translateX(-50%); 
+    top: 20px;
+    padding: 10px 15px;        
+    border: 1px solid #091307; 
+    border-radius: 12px; 
+    width: 350px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+
+
+.formular {
+    text-align: center;
+    margin-top: 150px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    justify-content: center;
+    gap: 20px;
+    max-width: 800px; 
+    margin: 0 auto;
+}
+
+.item {
+    text-align: center;
+}
+
+.item img {
+    width: 80px;
+}
+
+input, textarea {
+    background-color: #b6b5ad;
+    width: 140px;
+    padding: 5px;
+    border-radius: 6px;
+    border: 1px solid #1e1515;
+    margin-top: 5px;
+}
+
+textarea {
+    height: 40px;
+    resize: none;
+}
+
+.submit {
+    margin-top: 30px;
+    background-color: #3c9d2f;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-bottom:0;
+    transition: all 0.3s ease;
+}
+
+.submit:hover {
+    background-color: #0a5527cc;
+}
+
+.imagini {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 200px;
+    margin: 40px 0;
+    margin-top:0;
+    margin-bottom:0;
+}
+
+.imagini img {
+    width: 100%;
+    max-width: 250px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+
+.lista {
+    margin: 40px;
+}
+
+hr {
+    display: block;
+    border: 0;               
+    height: 1px;              
+    background-color: black;    
+    margin-top: 60px;
+    margin-bottom: 60px;        
+    width: 80%;          
+}
+
+
+@media (max-width: 1100px) {
+    .decor-circle, .logo {
+        display: none; 
+    }
+
+    .titlu {
+        position: relative; 
+        top: 0;
+        left: 0;
+        transform: none;
+        width: 90%;
+        margin: 20px auto; 
+        white-space: normal; 
+    }
+
+    .formular {
+        margin-top: 50px; 
+    }
+
+    .imagini {
+        gap: 50px; 
+    }
+}
+
+
+@media (max-width: 480px) {
+    .meniu {
+        flex-direction: column; 
+        gap: 10px;
+        align-items: center;
+    }
+
+    .grid {
+        grid-template-columns: 1fr; 
+        gap: 15px;
+    }
+
+    input, textarea {
+        width: 90%;
+    }
+
+    .imagini img {
+        max-width: 90%;
+    }
+
+    .lista {
+        margin: 20px;
+    }
+}
